@@ -1,0 +1,17 @@
+{
+  "name": "exchangeo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "",
+  "scripts": {
+    "start": "concurrently \"cd email-backend && npm start\" \"cd frontend && npm run dev\"",
+    "dev": "concurrently \"cd email-backend && npm run dev\" \"cd frontend && npm run dev\""
+  },
+  "keywords": [],
+  "author": "i0Ek3",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
